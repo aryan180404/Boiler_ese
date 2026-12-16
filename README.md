@@ -22,7 +22,7 @@ Start the animated boiler, then step through random test moments. Switch between
 
 **Skill** is 1 minus the model's MAE divided by the MAE of persistence (assuming the temperature stays as it is now).
 
-**Models benchmarked:** 14 scikit-learn, XGBoost and LightGBM models, counting the no-change (persistence) baseline:
+**Models benchmarked:** 14 scikit-learn/LightGBM models on time-ordered splits (XGBoost through its scikit-learn interface):
 - Baseline: persistence (no change).
 - Single models, default settings: linear regression, random forest, XGBoost, LightGBM.
 - Single models, tuned: random forest, XGBoost, LightGBM.
