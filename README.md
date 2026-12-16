@@ -22,6 +22,14 @@ Start the animated boiler, then step through random test moments. Switch between
 
 **Skill** is 1 minus the model's MAE divided by the MAE of persistence (assuming the temperature stays as it is now).
 
+**Models benchmarked:** 14 scikit-learn, XGBoost and LightGBM models, counting the no-change (persistence) baseline:
+- Baseline: persistence (no change).
+- Single models, default settings: linear regression, random forest, XGBoost, LightGBM.
+- Single models, tuned: random forest, XGBoost, LightGBM.
+- Hybrids with linear regression: linear regression plus a tuned random forest, XGBoost or LightGBM correction, and weighted averages of linear regression with each of the three.
+
+Against no-change, the selected models cut mean absolute error by 84%, 66% and 37% at 1, 5 and 10 minutes.
+
 **How the models were tested:**
 - **Split:** the five days of readings (one every 5 seconds) are split in time order into training (70%), validation (10%) and test (20%), with gaps so no label crosses into the next part.
 - **Validation:** sensors, inputs, settings, hybrid weights and the selected model are all chosen on validation.
