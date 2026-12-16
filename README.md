@@ -2,7 +2,7 @@
 
 Live page: https://boiler-ese.webflow.io/
 
-A static web page that shows forecasts of a coal-fired boiler's outlet steam temperature 1, 5 and 10 minutes ahead. It uses unseen test moments from a published dataset. B.Tech end-semester project by Aryan Agarwal (612309003).
+A static web page that shows forecasts of a coal-fired boiler's outlet steam temperature 1, 5 and 10 minutes ahead. It uses unseen test moments from a published dataset. Built by Aryan Agarwal as the forecasting engine behind [Kelvin Forward](https://kelvin-forward.vercel.app), a B2B product that forecasts boiler steam temperature up to 10 minutes ahead so operators can act before swings hit. Also submitted as a B.Tech end-semester project.
 
 Start the animated boiler, then step through random test moments. Switch between the 1, 5 and 10 minute forecasts to see:
 - the forecast and the actual value
